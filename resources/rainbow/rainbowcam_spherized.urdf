@@ -814,6 +814,1050 @@
         <sphere radius="0.021216"/>
       </geometry>
     </collision>
+    <collision>
+      <origin xyz="-0.321348 0.108423 0.194429" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.185702"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.325315 -0.204492 0.185045" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.184445"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.329298 0.223414 0.182331" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.179179"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.322449 -0.083896 0.187280" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.184729"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.379343 -0.269372 0.250233" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.131918"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.255763 0.275260 0.264947" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.119351"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.243362 -0.296334 0.109608" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.106970"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.227834 -0.308899 0.282156" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.094106"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.404429 0.290757 0.272643" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.106836"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.248115 0.288782 0.112694" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.112094"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.415456 -0.308083 0.091926" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.091326"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.320314 -0.012193 0.189994" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.185502"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.410743 0.291270 0.100278" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.099678"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.249691 -0.177482 0.270266" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.114055"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.232352 0.144628 0.099280" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.098680"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.429276 0.016369 0.302622" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.081704"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.416070 0.065313 0.094539" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.093939"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.409766 0.153023 0.281106" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.101548"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.409323 -0.089248 0.280782" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.101937"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.217978 -0.175885 0.085344" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.084290"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.211473 0.160977 0.307871" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.076458"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.211538 0.014230 0.308805" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.075375"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.430171 -0.133169 0.081861" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.081134"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.214032 0.045696 0.081312" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.080338"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.448930 -0.342981 0.316564" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.060022"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.419232 0.183949 0.090343" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.089743"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.204562 0.330053 0.310231" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.070807"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.220135 -0.063357 0.085739" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.085139"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.439221 -0.020669 0.072338" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.071738"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.201485 -0.068031 0.316964" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.067361"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.418379 -0.201396 0.294233" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.090092"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.213928 -0.322966 0.179584" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.080218"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.319051 -0.335250 0.068708" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.068073"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.189475 0.343697 0.056264" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.055664"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.445386 -0.224958 0.064198" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.063598"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.446588 0.335035 0.064738" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.064113"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.311035 -0.318091 0.298035" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.085229"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.204981 0.331736 0.204181" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.071278"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.324081 0.320891 0.301441" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.082432"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.438391 0.330495 0.192359" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.072820"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.447590 -0.344892 0.184628" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.058376"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.431736 0.330186 0.306746" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.073083"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.315319 0.342353 0.064072" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.060966"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.178897 -0.345880 0.048364" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043935"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.208027 0.240902 0.075837" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.074294"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.446756 -0.342320 0.063255" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.060877"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.200200 0.093979 0.315792" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.066496"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.443318 0.219918 0.318175" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.066145"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.212985 -0.243306 0.305026" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.079280"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.201791 -0.258291 0.065111" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.064511"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.193634 -0.353333 0.325617" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049922"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.452652 0.093767 0.325333" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.058659"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.195191 0.253025 0.319761" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.061420"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.376798 0.348890 0.052622" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.052022"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.439685 0.138711 0.070974" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.070374"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.377552 -0.346281 0.322919" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.057047"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.456489 -0.285111 0.322748" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.054837"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.458930 0.236724 0.053832" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.052299"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.195055 -0.149528 0.329380" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.054715"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.180718 -0.115800 0.050937" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047026"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.457252 -0.077114 0.052138" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.051538"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.464367 -0.361889 0.244668" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.041386"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.463174 -0.129565 0.331015" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.048067"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.177410 0.354740 0.124680" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043295"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.195730 -0.022291 0.059255" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.058655"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.347723 -0.244182 0.155011" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.154411"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.187485 0.171958 0.052991" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.052391"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.251992 -0.358523 0.036952" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.036352"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.250110 0.367410 0.039584" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.035656"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.189782 0.095254 0.056310" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.055710"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.390577 -0.353741 0.050027" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049427"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.309531 0.208137 0.213238" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.170277"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.466161 0.363551 0.118573" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039727"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.271689 0.353287 0.329251" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049976"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.462535 -0.067655 0.331462" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.048772"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.465091 0.056351 0.044543" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043936"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.185910 -0.345562 0.112871" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.052232"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.454627 0.335971 0.330319" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.053973"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.456142 -0.275907 0.055748" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.055148"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.462656 0.357649 0.261004" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.045671"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.258848 -0.350360 0.333328" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.050794"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.179034 -0.358055 0.241822" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.045231"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.463074 -0.354359 0.117899" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.048192"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.184835 0.275995 0.051544" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.050944"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.378463 0.367937 0.356899" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.027423"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.316854 -0.217417 0.209748" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.173693"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.476791 0.274432 0.346605" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.034526"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.191478 -0.302825 0.331125" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.053055"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.461212 -0.174167 0.047960" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047360"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.460540 -0.217365 0.333935" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.050344"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.187237 -0.203294 0.050016" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049416"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.172589 0.370098 0.256586" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.033178"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.461225 0.158182 0.326790" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.050061"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.464664 0.287022 0.036195" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.035595"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.204788 -0.367766 0.028305" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.027705"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.460370 0.185907 0.049438" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.048838"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.184402 0.356527 0.344506" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039763"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.188716 -0.315150 0.054758" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.054158"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.203077 -0.192645 0.315745" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.068523"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.324099 0.096061 0.168582" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.167982"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.470014 0.364686 0.025916" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.025316"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.477108 0.100912 0.028859" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.028259"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.190624 0.203369 0.328098" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.056162"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.272978 -0.169509 0.139519" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.138919"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.178292 0.023123 0.047320" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.044563"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.396423 -0.034166 0.109100" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.108500"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.171833 -0.073449 0.029766" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.029166"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.471416 -0.009787 0.335205" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039911"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.468145 0.000862 0.049826" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043165"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.210336 -0.106675 0.315158" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.069160"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.163566 0.228702 0.031044" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.029368"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.166883 -0.164216 0.038662" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.032975"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.471171 -0.351511 0.035371" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.034771"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.324909 0.260414 0.131794" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.131194"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.468273 -0.132951 0.043642" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043042"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.200640 -0.031838 0.315130" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.066922"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.487232 -0.369260 0.348844" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.024044"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.171730 0.051855 0.356188" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.027981"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.410440 0.355319 0.038573" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.037973"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.321883 -0.353445 0.334575" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049595"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.438640 0.052846 0.308585" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.072536"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.476311 0.359436 0.338459" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.034975"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.283240 -0.377927 0.024374" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.023774"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.440052 -0.199838 0.070650" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.070050"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.303286 0.228295 0.156217" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.155617"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.279827 0.364275 0.050607" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.038862"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.251772 0.045934 0.118709" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.118073"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.180692 0.276598 0.330303" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047009"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.461317 -0.193557 0.332596" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049975"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.180185 0.127921 0.051428" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.046394"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.206035 -0.339891 0.287219" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.063316"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.174395 0.348365 0.159060" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040712"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.357559 -0.341043 0.056320" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.055720"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.466316 -0.311410 0.053563" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.044986"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.172166 -0.366979 0.345935" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.036225"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.329468 0.356565 0.337721" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.046602"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.167593 0.079305 0.033360" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.032760"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.235598 0.337482 0.333793" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.050435"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.181074 -0.363249 0.047707" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.038758"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.155071 -0.376396 0.156197" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.021378"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.181203 0.375752 0.028588" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.027554"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.468283 0.375663 0.148084" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.027655"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.398155 -0.355731 0.345257" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039067"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.312614 -0.102131 0.214577" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.169674"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.332970 0.353578 0.052061" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.049598"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.397219 0.346983 0.320818" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.056347"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.476723 -0.048761 0.020052" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.019452"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.274265 -0.199908 0.076640" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.076040"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.174030 0.105351 0.342774" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040340"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.176956 -0.220401 0.043327" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.042642"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.454046 -0.331694 0.281021" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.057235"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.196845 0.370634 0.032478" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.031878"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.162500 -0.273056 0.029026" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.028426"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.248942 -0.138302 0.063297" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.062697"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.178847 0.305430 0.038872" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.038272"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.479419 0.364422 0.242205" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.031876"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.463881 -0.318996 0.319698" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047414"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.184502 -0.363740 0.189519" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039553"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.181789 0.355132 0.096603" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047948"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.368451 0.167634 0.084864" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.084264"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.428959 -0.249857 0.304938" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.079391"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.463525 0.145246 0.045819" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.045219"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.249756 0.068726 0.279360" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.104927"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.188149 -0.034488 0.044035" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043435"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.187976 -0.256571 0.333083" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.051223"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.464280 -0.347718 0.145494" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.047012"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.184993 -0.361318 0.055637" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.041992"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.238155 -0.347010 0.344619" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.039634"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.448304 0.297042 0.063639" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.062948"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.470759 0.209025 0.346681" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.037531"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.478513 -0.268075 0.029251" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.028651"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.431889 -0.353930 0.044329" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.043729"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.470324 0.120089 0.364027" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.020271"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.178197 0.205990 0.037427" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.036827"/>
+      </geometry>
+    </collision>
   </link>
   <link name="wheel_r">
     <inertial>
