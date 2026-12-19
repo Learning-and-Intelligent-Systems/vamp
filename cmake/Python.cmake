@@ -18,7 +18,8 @@ if(VAMP_BUILD_PYTHON_BINDINGS)
   # translation unit (droid and pr2x alone are two thirds of the source), so
   # the set decides the build time. VAMP_ROBOT_SET names one:
   #   default    rainbow, rainbowl (the left hand's attachment frame), spot
-  #   extended   default + rainbowcam, rainbowcaml, droid, pandax, fetchx, pr2x, movo
+  #   extended   default + rainbowcam, rainbowcaml, droid, pandax, fetchx, pr2x, movo,
+  #              vega, vegal (Dexmate Vega 1 Pro; vegal = the left hand's attachment frame)
   #   upstream   upstream VAMP's own: sphere, ur5, panda, fetch, baxter
   # An explicit VAMP_ROBOT_MODULES / VAMP_ROBOT_STRUCTS pair overrides it.
   # A robot left out is absent from the Python module (vamp.robots lists what
@@ -34,9 +35,9 @@ if(VAMP_BUILD_PYTHON_BINDINGS)
       set(VAMP_ROBOT_STRUCTS ${_vamp_default_structs})
     elseif(VAMP_ROBOT_SET STREQUAL "extended")
       set(VAMP_ROBOT_MODULES ${_vamp_default_modules}
-        rainbowcam rainbowcaml droid pandax fetchx pr2x movo)
+        rainbowcam rainbowcaml droid pandax fetchx pr2x movo vega vegal)
       set(VAMP_ROBOT_STRUCTS ${_vamp_default_structs}
-        RainbowCam RainbowCaml Droid Pandax Fetchx Pr2x Movo)
+        RainbowCam RainbowCaml Droid Pandax Fetchx Pr2x Movo Vega Vegal)
     elseif(VAMP_ROBOT_SET STREQUAL "upstream")
       set(VAMP_ROBOT_MODULES sphere ur5 panda fetch baxter)
       set(VAMP_ROBOT_STRUCTS Sphere UR5 Panda Fetch Baxter)
