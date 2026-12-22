@@ -6,13 +6,6 @@
 
 using vamp::robots::Sphere;
 
-namespace
-{
-    // Sphere's configuration space bounds, mirrored from src/impl/vamp/robots/sphere.hh.
-    constexpr std::array<float, 3> lows{-10.F, -10.F, 0.F};
-    constexpr std::array<float, 3> highs{10.F, 10.F, 5.F};
-}  // namespace
-
 TEST_CASE("Halton sequence stays within the robot's configuration bounds", "[random][halton]")
 {
     vamp::rng::Halton<Sphere> halton;
@@ -22,8 +15,10 @@ TEST_CASE("Halton sequence stays within the robot's configuration bounds", "[ran
         const auto config = halton.next();
         for (auto d = 0U; d < Sphere::dimension; ++d)
         {
-            REQUIRE(config.element(d) >= lows[d]);
-            REQUIRE(config.element(d) <= highs[d]);
+            // The lab's Sphere coordinates are x, y and heading. Each
+            // interval starts at s_a and has width s_m.
+            REQUIRE(config.element(d) >= Sphere::s_a[d]);
+            REQUIRE(config.element(d) <= Sphere::s_a[d] + Sphere::s_m[d]);
         }
     }
 }

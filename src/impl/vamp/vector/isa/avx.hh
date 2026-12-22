@@ -481,7 +481,9 @@ namespace vamp
             sign_bit = and_(sign_bit, ps_sign_mask);
             auto y = mul(x, ps_cephes_FOPI);
 
-            auto emm2 = IntVector::from(y);
+            // The polynomial expects |x| <= pi/4 after range reduction.
+            // Truncate before rounding up to an even octant, as on NEON.
+            auto emm2 = _mm256_cvttps_epi32(y);
 
             // j=(j+1) & (~1) (see the cephes sources)
             emm2 = IntVector::add(emm2, pi32_1);
