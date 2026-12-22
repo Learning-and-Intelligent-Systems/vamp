@@ -1,6 +1,7 @@
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
 
+#include <cmath>
 #include <vamp/vector.hh>
 
 using Catch::Approx;
@@ -99,4 +100,17 @@ TEST_CASE("FloatVector comparisons report all/any/none over a full-width vector"
     REQUIRE((v > 1.F).all());
     REQUIRE((v < 1.F).none());
     REQUIRE((v > 1.F).any());
+}
+
+TEST_CASE("FloatVector sine stays accurate just beyond odd multiples of pi/8", "[vector]")
+{
+    // Rounding 4*abs(x)/pi before the even-octant adjustment sends these
+    // angles outside the polynomial's reduction interval.
+    const std::array<float, 4> angles{0.40F, -0.40F, 1.97F, -1.97F};
+    const auto result = FloatVector<4>(angles).sin();
+    for (std::size_t i = 0; i < angles.size(); ++i)
+    {
+        CAPTURE(angles[i]);
+        REQUIRE(std::abs(result.element(i) - std::sin(double(angles[i]))) < 2e-7);
+    }
 }
