@@ -75,7 +75,7 @@ namespace vamp::collision
             }
         }
 
-      private:
+    private:
         inline static auto lane(const DataT &v) noexcept -> float
         {
             if constexpr (std::is_same_v<DataT, float>)

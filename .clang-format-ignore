@@ -1,0 +1,3 @@
+# Cricket generates the robot kinematics and collision kernels. Regenerate
+# them from the model source so formatting does not rewrite millions of lines.
+src/impl/vamp/robots/*.hh
