@@ -4,6 +4,7 @@ add_executable(vamp_tests
     test_collision_math.cc
     test_vector.cc
     test_halton.cc
+    test_rrtc.cc
     test_capt.cc
     test_polytope.cc
 )
