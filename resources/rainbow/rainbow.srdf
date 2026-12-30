@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <robot name="rainbow">
-  <!-- Rainbow VAMP self-collision pairs (spheres_rainbow_1004/make_srdf.py), 36 links, 630 pairs: 421 checked; disabled: Contact 2, Derived 60, Fixed 6, Never 141. Derived = qaa derived('rainbow').self_collision_exclusions; Fixed = rigid in VAMP's model (head pan/tilt baked); Never = the exact hulls never touch within the master limits (random census + distance minimisation); Contact = hulls a few mm apart at the stow posture. -->
+  <!-- Rainbow VAMP self-collision pairs (cricket tools/spherize/rainbow/make_srdf.py; the wrist's, 2026-12-30, wrist_pairs.py), 34 links, 561 pairs: 370 checked; disabled: Contact 2, Derived 50, Fixed 6, Never 133. Derived = qaa derived('rainbow').self_collision_exclusions; Fixed = rigid in VAMP's model (head pan/tilt baked); Never = the exact hulls never touch within the master limits (random census + distance minimisation); Contact = hulls a few mm apart at the stow posture. -->
   <disable_collisions link1="base" link2="wheel_r" reason="Adjacent"/>
   <disable_collisions link1="base" link2="wheel_l" reason="Adjacent"/>
   <disable_collisions link1="base" link2="link_torso_0" reason="Adjacent"/>
@@ -100,7 +100,6 @@
   <disable_collisions link1="link_right_arm_1" link2="link_right_arm_3" reason="Never"/>
   <disable_collisions link1="link_right_arm_1" link2="link_right_arm_4" reason="Never"/>
   <disable_collisions link1="link_right_arm_1" link2="link_right_arm_5" reason="Never"/>
-  <disable_collisions link1="link_right_arm_1" link2="link_right_arm_6" reason="Never"/>
   <disable_collisions link1="link_right_arm_1" link2="link_left_arm_0" reason="Never"/>
   <disable_collisions link1="link_right_arm_1" link2="link_left_arm_1" reason="Never"/>
   <disable_collisions link1="link_right_arm_1" link2="link_left_arm_2" reason="Never"/>
@@ -112,7 +111,6 @@
   <disable_collisions link1="link_right_arm_2" link2="link_right_arm_3" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_2" link2="link_right_arm_4" reason="Never"/>
   <disable_collisions link1="link_right_arm_2" link2="link_right_arm_5" reason="Never"/>
-  <disable_collisions link1="link_right_arm_2" link2="link_right_arm_6" reason="Never"/>
   <disable_collisions link1="link_right_arm_2" link2="link_left_arm_0" reason="Never"/>
   <disable_collisions link1="link_right_arm_2" link2="link_left_arm_1" reason="Never"/>
   <disable_collisions link1="link_right_arm_2" link2="link_head_0" reason="Never"/>
@@ -123,22 +121,18 @@
   <disable_collisions link1="link_right_arm_3" link2="link_right_arm_6" reason="Never"/>
   <disable_collisions link1="link_right_arm_3" link2="link_left_arm_0" reason="Never"/>
   <disable_collisions link1="link_right_arm_3" link2="link_left_arm_1" reason="Never"/>
-  <disable_collisions link1="link_right_arm_3" link2="FT_sensor_R" reason="Never"/>
   <disable_collisions link1="link_right_arm_3" link2="ee_right" reason="Never"/>
   <disable_collisions link1="link_right_arm_3" link2="ee_finger_r1" reason="Never"/>
   <disable_collisions link1="link_right_arm_3" link2="ee_finger_r2" reason="Never"/>
   <disable_collisions link1="link_right_arm_4" link2="link_right_arm_5" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_4" link2="link_right_arm_6" reason="Never"/>
-  <disable_collisions link1="link_right_arm_4" link2="FT_sensor_R" reason="Never"/>
   <disable_collisions link1="link_right_arm_4" link2="ee_right" reason="Never"/>
   <disable_collisions link1="link_right_arm_4" link2="ee_finger_r1" reason="Never"/>
   <disable_collisions link1="link_right_arm_4" link2="ee_finger_r2" reason="Never"/>
   <disable_collisions link1="link_right_arm_5" link2="link_right_arm_6" reason="Adjacent"/>
-  <disable_collisions link1="link_right_arm_5" link2="FT_sensor_R" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_5" link2="ee_right" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_5" link2="ee_finger_r1" reason="Never"/>
   <disable_collisions link1="link_right_arm_5" link2="ee_finger_r2" reason="Never"/>
-  <disable_collisions link1="link_right_arm_6" link2="FT_sensor_R" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_6" link2="ee_right" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_6" link2="ee_finger_r1" reason="Adjacent"/>
   <disable_collisions link1="link_right_arm_6" link2="ee_finger_r2" reason="Adjacent"/>
@@ -155,7 +149,6 @@
   <disable_collisions link1="link_left_arm_1" link2="link_left_arm_3" reason="Never"/>
   <disable_collisions link1="link_left_arm_1" link2="link_left_arm_4" reason="Never"/>
   <disable_collisions link1="link_left_arm_1" link2="link_left_arm_5" reason="Never"/>
-  <disable_collisions link1="link_left_arm_1" link2="link_left_arm_6" reason="Never"/>
   <disable_collisions link1="link_left_arm_1" link2="link_head_0" reason="Never"/>
   <disable_collisions link1="link_left_arm_1" link2="link_head_1" reason="Never"/>
   <disable_collisions link1="link_left_arm_1" link2="link_head_2" reason="Never"/>
@@ -163,38 +156,27 @@
   <disable_collisions link1="link_left_arm_2" link2="link_left_arm_3" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_2" link2="link_left_arm_4" reason="Never"/>
   <disable_collisions link1="link_left_arm_2" link2="link_left_arm_5" reason="Never"/>
-  <disable_collisions link1="link_left_arm_2" link2="link_left_arm_6" reason="Never"/>
   <disable_collisions link1="link_left_arm_2" link2="link_head_0" reason="Never"/>
   <disable_collisions link1="link_left_arm_2" link2="link_head_1" reason="Never"/>
   <disable_collisions link1="link_left_arm_2" link2="link_head_2" reason="Never"/>
   <disable_collisions link1="link_left_arm_3" link2="link_left_arm_4" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_3" link2="link_left_arm_5" reason="Never"/>
   <disable_collisions link1="link_left_arm_3" link2="link_left_arm_6" reason="Never"/>
-  <disable_collisions link1="link_left_arm_3" link2="FT_sensor_L" reason="Never"/>
   <disable_collisions link1="link_left_arm_3" link2="ee_left" reason="Never"/>
   <disable_collisions link1="link_left_arm_3" link2="ee_finger_l1" reason="Never"/>
   <disable_collisions link1="link_left_arm_3" link2="ee_finger_l2" reason="Never"/>
   <disable_collisions link1="link_left_arm_4" link2="link_left_arm_5" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_4" link2="link_left_arm_6" reason="Never"/>
-  <disable_collisions link1="link_left_arm_4" link2="FT_sensor_L" reason="Never"/>
   <disable_collisions link1="link_left_arm_4" link2="ee_left" reason="Never"/>
   <disable_collisions link1="link_left_arm_4" link2="ee_finger_l1" reason="Never"/>
   <disable_collisions link1="link_left_arm_4" link2="ee_finger_l2" reason="Never"/>
   <disable_collisions link1="link_left_arm_5" link2="link_left_arm_6" reason="Adjacent"/>
-  <disable_collisions link1="link_left_arm_5" link2="FT_sensor_L" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_5" link2="ee_left" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_5" link2="ee_finger_l1" reason="Never"/>
   <disable_collisions link1="link_left_arm_5" link2="ee_finger_l2" reason="Never"/>
-  <disable_collisions link1="link_left_arm_6" link2="FT_sensor_L" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_6" link2="ee_left" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_6" link2="ee_finger_l1" reason="Adjacent"/>
   <disable_collisions link1="link_left_arm_6" link2="ee_finger_l2" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_R" link2="ee_right" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_R" link2="ee_finger_r1" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_R" link2="ee_finger_r2" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_L" link2="ee_left" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_L" link2="ee_finger_l1" reason="Adjacent"/>
-  <disable_collisions link1="FT_sensor_L" link2="ee_finger_l2" reason="Adjacent"/>
   <disable_collisions link1="ee_right" link2="ee_finger_r1" reason="Adjacent"/>
   <disable_collisions link1="ee_right" link2="ee_finger_r2" reason="Adjacent"/>
   <disable_collisions link1="ee_finger_r1" link2="ee_finger_r2" reason="Fixed"/>
